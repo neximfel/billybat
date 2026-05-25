@@ -1,0 +1,614 @@
+
+@import "extend.scss";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+html{
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: none;
+    font-family: 'Barlow', sans-serif;
+}
+a{
+    text-decoration: none;
+}
+button{
+    border-style: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+header{
+    nav{
+        @extend %for-nav;
+        button{
+            @extend %for-but;
+        }
+        a{
+            @extend %for-nav-a;
+            &:hover{
+                @extend %for-nav-a-hover;
+            }
+        }
+    }
+}
+//                  СЕКЦИЯ 1
+.sec1{
+    @extend %for-sec1;
+    .sec1_main{
+        @extend %for-sec1-main;
+        h1{
+            @extend %for-sec1-main-h1;
+        }
+        p{
+            @extend %for-sec1-main-p;
+        }
+        .sec1_main_vvod{
+            @extend %for-sec1-main-vvod;
+            input{
+                @extend %for-sec1-main-vvod-input;
+                &::placeholder{
+                    font-size: 0.75rem;
+                    color: black;
+                }
+            }
+            button{
+                @extend %for-sec1-main-vvod-but;
+                &:hover{
+                    font-size: 0.9rem;
+                    font-weight: 500;
+                }
+            }
+        }
+    }
+}
+//                  СЕКЦИЯ 2
+.sec2{
+    @extend %for-sec2;
+    .sec2_main{
+        .sec2_main_top{
+            div{
+                @extend %for-sec2-main-div;
+                img{
+                    @extend %for-sec2-main-imgs;
+                }
+            }
+        }
+        .sec2_main_mid{
+            .sec2_main_mid_panel{
+                @extend %for-sec2-main-mid-panel;
+                .sec2_main_mid_panel_top{
+                    @extend %for-sec2-main-mid-panel-top;
+                    div{
+                        @extend %for-sec2-main-mid-panel-top-div;
+                        a{
+                            @extend %for-sec2-main-mid-panel-top-div-a;
+                            &:hover{
+                                font-size: 1rem;
+                            }
+                        }
+                    }
+                }
+                .sec2_main_mid_panel_bot{
+                    @extend %for-sec2-main-mid-panel-bot;
+                    img{
+                        @extend %for-sec2-main-mid-panel-bot-img;
+                    }
+                }
+            }
+        }
+    }
+}
+//                 СЕКЦИЯ 2.1
+.sec2_main_bot{
+    @extend %for-sec2-main-bot;
+    .sec2_main_bot_inside{
+        @extend %for-sec2-main-bot-inside;
+        h1{
+            @extend %for-sec2-main-bot-inside-h1;
+        }
+        .sec2_main_bot_inside_slider{
+            @extend %for-sec2-main-bot-inside-slider;
+            .sec2_main_bot_inside_photos{
+                @extend %for-sec2-main-bot-inside-photos;
+                .slide{
+                    @extend %for-sec2-main-bot-inside-photos-slide;
+                }
+                .slide.prev{
+                    @extend %for-sec2-main-bot-inside-photos-slide-prev;
+                }
+                .slide.active{
+                    @extend %for-sec2-main-bot-inside-photos-slide-active;
+                }
+                .slide.next{
+                    @extend %for-sec2-main-bot-inside-photos-slide-next;
+                }
+            }
+        }
+        .sec2_main_bot_inside_buttons{
+            @extend %for-sec2-main-bot-inside-buttons;
+            button{
+                @extend %for-sec2-main-bot-inside-buttons-button;
+                &:hover{
+                    @extend %for-sec2-main-bot-inside-buttons-button-hover;
+                }
+            }
+        }
+        p{
+            @extend %for-sec2-main-bot-inside-p;
+        }
+    }
+}
+//                  СЕКЦИЯ 3
+.sec3{
+    @extend %for-sec3;
+    .sec3_main{
+        @extend %for-sec3-main;
+        p{
+            @extend %for-sec3-main-p;
+        }
+        h1{
+            @extend %for-sec3-main-h1;
+        }
+    }
+}
+//                  СЕКЦИЯ 4
+.sec4{
+    @extend %for-sec4;
+    .sec4_main{
+        @extend %for-sec4-main;
+        .sec4_main_home{
+            @extend %for-sec4-main-home;
+            p{
+                @extend %for-sec4-main-home-p;
+            }
+        }
+        h2{
+            @extend %for-sec4-main-h2;
+        }
+        h1{
+            @extend %for-sec4-main-h1;
+        }
+        .sec4_main_zak{
+            @extend %for-sec4-main-zak;
+            .sec4_main_zak_boxes{
+                @extend %for-sec4-main-zak-boxes;
+                div{
+                    @extend %for-sec4-main-zak-div;
+                }
+                p{
+                    @extend %for-sec4-main-zak-p;
+                }
+            }
+        }
+        .sec4_main_breakdown{
+            @extend %for-sec4-main-breakdown;
+            .sec4_main_breakdown_inside{
+                @extend %for-sec4-main-breakdown-inside;
+                .sec4_main_breakdown_inside_title{
+                    @extend %for-sec4-main-breakdown-inside-title;
+                    .sec4_revenue{
+                        @extend %for-sec4-revenue;
+                    }
+                    .sec4_other{
+                        @extend %for-sec4-other;
+                    }
+                }
+                #sec4_main_breakdown_inside_bot{
+                    .sec4_platform{
+                        @extend %for-sec4-platform;
+                        .sec4_platform_title{
+                            width: 400px;
+                            .sec4_platform1{
+                                @extend %for-sec4-platform1;
+                                div{
+                                    h3{
+                                        @extend %for-sec4-platform1-h3;
+                                    }
+                                    p{
+                                        @extend %for-sec4-platform1-p;
+                                    }
+                                }
+                            }
+                        }
+                        .sec4_platform2{
+                            @extend %for-sec4-platform2;
+                            h2{
+                               @extend %for-sec4-platform2-h2; 
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .sec4_main_works{
+            @extend %for-sec4-main-works;
+            .sec4_main_works_inside{
+                @extend %for-sec4-main-works-inside;
+                .sec4_main_works_inside_left{
+                    @extend %for-sec4-main-works-inside-left;
+                    h1{
+                        @extend %for-sec4-main-works-inside-left-h1;
+                    }
+                    p{
+                        @extend %for-sec4-main-works-inside-left-p;
+                    }
+                }
+                .sec4_main_works_inside_right{
+                    @extend %for-sec4-main-works-inside-right;
+                }
+            }
+        }
+    }
+}
+//                  СЕКЦИЯ 5
+.sec5{
+    @extend %for-sec5;
+    .sec5_main{
+        @extend %for-sec5-main;
+        .sec5_main_title{
+            @extend %for-sec5-main-title;
+            .sec5_main_pay{
+                @extend %for-sec5-main-pay;
+                p{
+                    @extend %for-sec5-main-pay-p;
+                }
+            }
+            h2{
+                @extend %for-sec5-main-title-h2;
+            }
+            h1{
+                @extend %for-sec5-main-title-h1;
+            }
+        }
+        #sec5_main_mid{
+            @extend %for-sec5-main-mid;
+            article{
+                @extend %for-sec5-main-mid-art;
+                .sec5_main_mid_art_inside{
+                    @extend %for-sec5-main-mid-art-inside;
+                    div{
+                        @extend %for-sec5-main-mid-art-inside-div;
+                        h2{
+                            @extend %for-sec5-main-mid-art-inside-div-h2;
+                        }
+                        p{
+                            @extend %for-sec5-main-mid-art-inside-div-p;
+                        }
+                    }
+                    img{
+                        @extend %for-sec5-main-mid-art-inside-img;
+                    }
+                }
+            }
+        }
+        .sec5_main_bot{
+            @extend %for-sec5-main-bot;
+            .sec5_main_bot_inside{
+                @extend %for-sec5-main-bot-inside;
+                .sec5_main_bot_inside_left{
+                    @extend %for-sec5-main-bot-inside-left;
+                    h3{
+                        @extend %for-sec5-main-bot-inside-left-h3;
+                    }
+                    button{
+                        @extend %for-sec5-main-bot-inside-left-button;
+                        p{
+                            @extend %for-sec5-main-bot-inside-left-button-p;
+                        }
+                    }
+                }
+                .sec5_main_bot_inside_right{
+                    @extend %for-sec5-main-bot-inside-right;
+                    p{
+                        @extend %for-sec5-main-bot-inside-right-p;
+                    }
+                    div{
+                        @extend %for-sec5-main-bot-inside-right-div;
+                    }
+                }
+            }
+        }
+    }
+}
+//                  СЕКЦИЯ 6
+.sec6{
+    @extend %for-sec6;
+    .sec6_main{
+        @extend %for-sec6-main;
+        .sec6_main_splits{
+            @extend %for-sec6-main-splits;
+            p{
+                @extend %for-sec6-main-splits-p;
+            }
+        }
+        h2{
+            @extend %for-sec6-main-h2;
+        }
+        .sec6_main_title{
+            @extend %for-sec6-main-title;
+            h1{
+                @extend %for-sec6-main-title-h1;
+            }
+        }
+        .sec6_main_bot{
+            @extend %for-sec6-main-bot;
+            .sec6_main_bot_left{
+                @extend %for-sec6-main-bot-left;
+                h3{
+                    @extend %for-sec6-main-bot-left-h3;
+                }
+                .sec6_main_bot_left_platforms{
+                    @extend %for-sec6-main-bot-left-platforms;
+                    h3{
+                        @extend %for-sec6-main-bot-left-platforms-h3;
+                    }
+                    #sec6_main_bot_left_platforms{
+                        @extend %for-sec6-main-bot-left-platforms-id;
+                    }
+                    .sec6_main_bot_left_platforms_panel{
+                        @extend %for-sec6-main-bot-left-platforms-panel;
+                        div{
+                            @extend %for-sec6-main-bot-left-platforms-panel-div;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+//                  СЕКЦИЯ 7
+.sec7{
+    @extend %for-sec7;
+    .sec7_main{
+        @extend %for-sec7-main;
+        .sec7_main_collectives{
+            @extend %for-sec7-main-collectives;
+            p{
+                @extend %for-sec7-main-collectives-p;
+            }
+        }
+        h2{
+            @extend %for-sec7-main-h2;
+        }
+        h1{
+            @extend %for-sec7-main-h1;
+        }
+        p{
+            @extend %for-sec7-main-p;
+        }
+        .sec7_main_bot{
+            img{
+                @extend %for-sec7-main-bot-img;
+            }
+        }
+    }
+}
+//                  СЕКЦИЯ 8
+.sec8{
+    @extend %for-sec8;
+    .sec8_main{
+        @extend %for-sec8-main;
+        h1{
+            @extend %for-sec8-main-h1;
+        }
+        .sec8_main_bot{
+            article{
+                @extend %for-sec8-main-bot-art;
+                .sec8_main_bot_art_inside{
+                    @extend %for-sec8-main-bot-art-inside;
+                    .sec8_main_bot_art_title{
+                        @extend %for-sec8-main-bot-art-title;
+                        p{
+                            @extend %for-sec8-main-bot-art-title-p;
+                        }
+                        h5{
+                            @extend %for-sec8-main-bot-art-title-h5;
+                        }
+                    }
+                    .sec8_main_bot_art_text{
+                        @extend %for-sec8-main-bot-art-text;
+                        .sec8_main_bot_art_text_title{
+                            @extend %for-sec8-main-bot-art-text-title;
+                            .sec8_main_bot_art_text_airrack{
+                                @extend %for-sec8-main-bot-art-text-airrack;
+                                div{
+                                    p{
+                                        @extend %for-sec8-main-bot-art-text-airrack-p;
+                                    }
+                                }
+                            }
+                            h2{
+                                @extend %for-sec8-main-bot-art-text-title-h2;
+                            }
+                        }
+                        .sec8_main_bot_art_text_channels{
+                            .sec8_main_bot_art_text_channels_box_main{
+                                @extend %for-sec8-main-bot-art-text-channels-box-main;
+                                h2{
+                                    @extend %for-sec8-main-bot-art-text-channels-box-main-h2;
+                                }
+                            }
+                            .sec8_main_bot_art_text_channels_box{
+                                @extend %for-sec8-main-bot-art-text-channels-box;
+                                div{
+                                    @extend %for-sec8-main-bot-art-text-channels-box-div;
+                                }
+                                p{
+                                    @extend %for-sec8-main-bot-art-text-channels-box-p;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+//                 СЕКЦИЯ 9
+.sec9{
+    @extend %for-sec9;
+    .sec9_main{
+        @extend %for-sec9-main;
+        .sec9_main_left{
+            @extend %for-sec9-main-left;
+        }
+        .sec9_main_right{
+            @extend %for-sec9-main-right;
+            .sec9_main_right_top{
+                @extend %for-sec9-main-right-top;
+                p{
+                    @extend %for-sec9-main-right-top-p;
+                }
+                h2{
+                    @extend %for-sec9-main-right-top-h2;
+                }
+            }
+            .sec9_main_right_bot{
+                @extend %for-sec9-main-right-bot;
+                div{
+                    @extend %for-sec9-main-right-bot-div;
+                    p{
+                        @extend %for-sec9-main-right-bot-div-p;
+                    }
+                }
+            }
+        }
+    }
+}
+//                 CЕКЦИЯ 10
+.sec10{
+    @extend %for-sec10;
+    .sec10_main{
+        @extend %for-sec10-main;
+        p{
+            @extend %for-sec10-main-p;
+        }
+        h2{
+            @extend %for-sec10-main-h2;
+        }
+        #sec10_main_bot{
+            @extend %for-sec10-main-bot;
+            article{
+                @extend %for-sec10-main-bot-art;
+                div{
+                    @extend %for-sec10-main-bot-art-div;
+                    h3{
+                        @extend %for-sec10-main-bot-art-div-h3;
+                    }
+                    p{
+                        @extend %for-sec10-main-bot-art-div-p;
+                    }
+                }
+                &:hover{
+                    @extend %for-sec10-main-bot-art-hover;
+                }
+            }
+        }
+    }
+}
+//                СЕКЦИЯ 11
+.sec11{
+    @extend %for-sec11;
+    .sec11_main{
+        @extend %for-sec11-main;
+        .sec11_main_top{
+            @extend %for-sec11-main-top;
+            .sec11_main_top_inside{
+                @extend %for-sec11-main-top-inside;
+                div{
+                    @extend %for-sec11-main-top-inside-div;
+                    p{
+                        @extend %for-sec11-main-top-inside-div-p;
+                    }
+                }
+                h2{
+                    @extend %for-sec11-main-top-inside-h2;
+                }
+                p{
+                    @extend %for-sec11-main-top-inside-p;
+                }
+                button{
+                    @extend %for-sec11-main-top-inside-button;
+                    &:hover{
+                        @extend %for-sec11-main-top-inside-button-hover;
+                    }
+                }
+            }
+        }
+        .sec11_main_bot{
+            div{
+                @extend %for-sec11-main-bot-div;
+                img{
+                    @extend %for-sec11-main-bot-div-img;
+                }
+            }
+            p{
+                @extend %for-sec11-main-bot-p;
+            }
+        }
+    }
+}
+//                ФУТЕР
+footer{
+    @extend %for-footer;
+    .footer_main{
+        @extend %for-footer-main;
+        .footer_main_left{
+            @extend %for-footer-main-left;
+            .footer_main_left1{
+                @extend %for-footer-main-left1;
+                h2{
+                    @extend %for-footer-main-left1-h2;
+                }
+                button{
+                    @extend %for-footer-main-left1-button;
+                    p{
+                        @extend %for-footer-main-left1-button-p;
+                    }
+                    .button_text_ok{
+                        @extend %for-footer-main-left1-button-ok;
+                    }
+                    &:hover{
+                        @extend %for-footer-main-left1-button-hover;
+                    }
+                }
+
+            }
+            .footer_main_left2{
+                @extend %for-footer-main-left2;
+                button{
+                    @extend %for-footer-main-left2-button;
+                    img{
+                        @extend %for-footer-main-left2-button-img;
+                    }
+                    p{
+                        @extend %for-footer-main-left2-button-p;
+                    }
+                }
+            }
+        }
+        .footer_main_right{
+            @extend %for-footer-main-right;
+            .footer_main_right_top{
+                @extend %for-footer-main-right-top;
+            }
+            .footer_main_right_bot{
+                div{
+                    @extend %for-footer-main-right-bot-div;
+                    a{
+                        @extend %for-footer-main-right-bot-div-a;
+                        &:hover{
+                            @extend %for-footer-main-right-bot-div-a-hover;
+                        }
+                    }
+                    p{
+                        @extend %for-footer-main-right-bot-div-p;
+                    }
+                }
+            }
+        }
+    }
+}
